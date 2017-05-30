@@ -1,2 +1,4 @@
 Welcome to the PokeD.Server wiki!
-this is a test page
+
+this is the list of all planned features:
+1) colors in chat
